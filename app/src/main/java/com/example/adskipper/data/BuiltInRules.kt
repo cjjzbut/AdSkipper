@@ -57,13 +57,11 @@ object BuiltInRules {
         "Skip Ads"
     )
 
-       val SKIP_REGEXES = listOf(
+    val SKIP_REGEXES = listOf(
         Regex("^\\s*跳过(\\s*\\(?\\d+\\s*[sS秒]?\\)?)?\\s*$"),
         Regex("^\\s*\\d+\\s*[sS秒]?\\s*跳过\\s*$"),
         Regex("^\\s*跳过广告\\s*\\d*\\s*[sS秒]?\\s*$"),
         Regex("^\\s*Skip(\\s*Ads?)?(\\s*\\(?\\d+\\s*[sS]?\\)?)?\\s*$", RegexOption.IGNORE_CASE),
         Regex("^\\s*\\d+\\s*[sS]?\\s*Skip\\s*$", RegexOption.IGNORE_CASE)
-    )
-
     )
 }
