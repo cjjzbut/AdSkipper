@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">开屏跳过助手</string>
+    <string name="accessibility_service_label">开屏跳过助手服务</string>
+    <string name="accessibility_service_description">自动识别应用开屏广告中的“跳过”按钮并模拟点击，提升启动体验。本服务仅在本地检测界面控件，不会收集或上传任何个人数据。</string>
+</resources>
